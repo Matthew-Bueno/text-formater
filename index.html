@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Formater</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📄Text Formater</h1>
+
+      <textarea name="typing" id="outputText"></textarea>
+
+      <div class="buttons">
+        <button onclick="uppercase()">UPPERCASE</button>
+        <button onclick="lowercase()">lowercase</button>
+        <button onclick="capitalize()">Capitalize Words</button>
+        <button onclick="removeExtraSpaces()">Remove Extra Spaces</button>
+        <button onclick="replaceWords()">Replace Words</button>
+        <button onclick="countCharacters()">Count Characters</button>
+      </div>
+
+        <h3>Formatted Text:</h3>
+        
+      <div class="output" id="output">
+        
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
